@@ -48,7 +48,7 @@ jobs:
           Write-Host "  >> Open mstsc and connect to: $ts_ip" -ForegroundColor Magenta
           Write-Host "==================================================" -ForegroundColor Green
 
-      - name: 4. Keep Server Alive (6 Hours)
+      - name: 4. Keep Server Alive (9 Hours)
         run: |
           for ($i = 1; $i -le 550; $i++) {
             Start-Sleep -Seconds 60
